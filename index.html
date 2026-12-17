@@ -4,110 +4,456 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cloud & DevOps Engineer | Portfolio</title>
+
+    <meta name="description" content="Sandeep Reddy's Cloud and DevOps portfolio showcasing AWS, Linux, Docker, Jenkins and cloud projects.">
+
+    <title>Sandeep Reddy | Cloud & DevOps Engineer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header>
-        <nav>
-            <h2 class="logo">MyPortfolio</h2>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+    <!-- NAVIGATION -->
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                SANDEEP Reddy<span>.DEV</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <a href="#contact" class="nav-button">
+                Let's Talk ↗
+            </a>
+
         </nav>
     </header>
 
-    <section id="home" class="hero">
-        <div>
-            <p class="intro">HELLO, I'M</p>
-            <h1>Sandeep</h1>
-            <h2>Cloud & DevOps Engineer</h2>
-            <p>
-                Aspiring Cloud and DevOps Engineer passionate about
-                AWS, automation, cloud infrastructure and deployment.
+
+    <!-- HERO SECTION -->
+
+    <section id="home" class="hero container">
+
+        <div class="hero-content reveal">
+
+            <div class="availability">
+                <span class="status-dot"></span>
+                Open to Opportunities
+            </div>
+
+            <p class="eyebrow">HELLO, WORLD! I'M</p>
+
+            <h1>
+                Sandeep Reddy<span class="blue-text">.</span>
+            </h1>
+
+            <h2>
+                Aspiring <span class="gradient-text">
+                Cloud & DevOps Engineer
+                </span>
+            </h2>
+
+            <p class="hero-description">
+                Passionate about building scalable cloud infrastructure,
+                automating deployments and exploring modern DevOps
+                technologies. Turning ideas into reliable cloud solutions.
             </p>
-            <a href="#projects" class="btn">View My Projects</a>
-            <a href="#contact" class="btn secondary">Contact Me</a>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="primary-button">
+                    Explore My Projects ↗
+                </a>
+
+                <a href="#contact" class="outline-button">
+                    Contact Me
+                </a>
+
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/sandeep3474"
+                   target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+
         </div>
+
+
+        <div class="hero-visual reveal">
+
+            <div class="glow-circle"></div>
+
+            <div class="terminal-card">
+
+                <div class="terminal-header">
+                    <div class="terminal-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <p>cloud-terminal.sh</p>
+                </div>
+
+                <div class="terminal-body">
+
+                    <p><span class="terminal-green">$</span> whoami</p>
+                    <p class="terminal-output">Cloud & DevOps Engineer</p>
+
+                    <br>
+
+                    <p><span class="terminal-green">$</span> skills --list</p>
+
+                    <p class="terminal-output">AWS</p>
+                    <p class="terminal-output">Docker</p>
+                    <p class="terminal-output">Jenkins</p>
+                    <p class="terminal-output">Linux</p>
+                    <p class="terminal-output">Git & GitHub</p>
+
+                    <br>
+
+                    <p><span class="terminal-green">$</span> status</p>
+                    <p class="terminal-success">Ready to build and learn_</p>
+
+                </div>
+
+            </div>
+
+            <div class="floating-tag tag-one">☁ AWS Cloud</div>
+            <div class="floating-tag tag-two">⚙ DevOps</div>
+
+        </div>
+
     </section>
 
-    <section id="about">
-        <h2>About Me</h2>
+
+    <!-- STATS -->
+
+    <section class="stats container reveal">
+
+        <div class="stat-card">
+            <h3>02</h3>
+            <p>Cloud Projects</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>08</h3>
+            <p>Technical Skills</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>100%</h3>
+            <p>Learning Mindset</p>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section id="about" class="section container">
+
+        <div class="section-heading reveal">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>About <span class="gradient-text">Me</span></h2>
+            <p>Building my journey in Cloud Computing and DevOps.</p>
+        </div>
+
+        <div class="about-card reveal">
+
+            <div class="about-icon">☁</div>
+
+            <div>
+                <h3>Cloud Enthusiast. Problem Solver. Future Engineer.</h3>
+
+                <p>
+                    I am an aspiring Cloud and DevOps Engineer looking
+                    for an opportunity to begin my professional career.
+
+                    I have worked on hands-on projects involving
+                    AWS cloud infrastructure, Jenkins CI/CD,
+                    Docker containerization and application deployment.
+
+                    I am continuously improving my technical skills
+                    and exploring ways to automate infrastructure
+                    and streamline software delivery.
+                </p>
+
+                <div class="about-tags">
+                    <span>Cloud Computing</span>
+                    <span>Automation</span>
+                    <span>Continuous Integration</span>
+                    <span>Continuous Deployment</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section id="skills" class="section skills-section">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY TECH STACK</p>
+                <h2>Technical <span class="gradient-text">Skills</span></h2>
+                <p>Technologies I use and continue to develop.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">☁</span>
+                    <h3>AWS</h3>
+                    <p>Cloud Infrastructure</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">🐧</span>
+                    <h3>Linux</h3>
+                    <p>Operating Systems</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">🐳</span>
+                    <h3>Docker</h3>
+                    <p>Containerization</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">⚙</span>
+                    <h3>Jenkins</h3>
+                    <p>CI/CD Automation</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">⌘</span>
+                    <h3>Git & GitHub</h3>
+                    <p>Version Control</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">🐍</span>
+                    <h3>Python</h3>
+                    <p>Programming Basics</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">🔄</span>
+                    <h3>CI/CD</h3>
+                    <p>Deployment Pipelines</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">🌐</span>
+                    <h3>Networking</h3>
+                    <p>Cloud Networking</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section id="projects" class="section container">
+
+        <div class="section-heading reveal">
+            <p class="eyebrow">WHAT I'VE BUILT</p>
+            <h2>Featured <span class="gradient-text">Projects</span></h2>
+            <p>Hands-on projects demonstrating my Cloud and DevOps learning.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- PROJECT ONE -->
+
+            <article class="project-card reveal">
+
+                <div class="project-top">
+                    <span class="project-number">PROJECT 01</span>
+                    <span class="project-symbol">☁</span>
+                </div>
+
+                <div class="project-art vpc-art">
+                    <div class="network-box">
+                        <div class="network-node">AWS</div>
+                        <div class="network-line"></div>
+                        <div class="network-nodes">
+                            <span>VPC</span>
+                            <span>SUBNETS</span>
+                            <span>ROUTES</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>AWS VPC Architecture</h3>
+
+                <p>
+                    Designed a modular and scalable virtual network
+                    architecture on Amazon Web Services, exploring
+                    VPC networking and cloud infrastructure.
+                </p>
+
+                <div class="project-tags">
+                    <span>AWS</span>
+                    <span>VPC</span>
+                    <span>Networking</span>
+                </div>
+
+                <a href="https://github.com/sandeep3474/AWS-VPC-Architecture"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    View Source Code ↗
+                </a>
+
+            </article>
+
+
+            <!-- PROJECT TWO -->
+
+            <article class="project-card reveal">
+
+                <div class="project-top">
+                    <span class="project-number">PROJECT 02</span>
+                    <span class="project-symbol">⚙</span>
+                </div>
+
+                <div class="project-art pipeline-art">
+                    <div class="pipeline">
+                        <span>Git</span>
+                        <b>→</b>
+                        <span>Jenkins</span>
+                        <b>→</b>
+                        <span>Docker</span>
+                    </div>
+                </div>
+
+                <h3>Java Deployment Using Jenkins & Docker</h3>
+
+                <p>
+                    Worked on automating Java web application
+                    deployment using Jenkins, Maven, GitHub,
+                    Docker containers and AWS EC2 instances.
+                </p>
+
+                <div class="project-tags">
+                    <span>AWS EC2</span>
+                    <span>Jenkins</span>
+                    <span>Docker</span>
+                    <span>Maven</span>
+                </div>
+
+                <a href="https://github.com/sandeep3474"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    Explore GitHub ↗
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CAREER GOAL -->
+
+    <section class="career-section container reveal">
+
+        <p class="eyebrow">MY NEXT CHAPTER</p>
+
+        <h2>Ready to contribute, learn and grow.</h2>
+
         <p>
-            I am an aspiring Cloud and DevOps Engineer looking to
-            start my career in cloud computing and automation.
-            I have hands-on project experience with AWS services,
-            Linux, Docker, Jenkins and Git.
-            I enjoy learning new technologies and building
-            scalable cloud infrastructure.
+            Looking for an opportunity to start my career
+            in Cloud Engineering, AWS or DevOps.
         </p>
+
+        <a href="#contact" class="primary-button">
+            Let's Connect ↗
+        </a>
+
     </section>
 
-    <section id="skills">
-        <h2>Technical Skills</h2>
-        <div class="skills-grid">
-            <div>AWS</div>
-            <div>Linux</div>
-            <div>Docker</div>
-            <div>Jenkins</div>
-            <div>Git & GitHub</div>
-            <div>Python</div>
-            <div>CI/CD</div>
-            <div>Cloud Computing</div>
-        </div>
-    </section>
 
-    <section id="projects">
-        <h2>My Projects</h2>
+    <!-- CONTACT -->
 
-        <div class="project-card">
-            <h3>AWS VPC Architecture</h3>
-            <p>
-                Designed and deployed a scalable virtual network
-                architecture on AWS using Amazon VPC and related
-                networking components.
-            </p>
-            <a href="https://github.com/sandeep3474/AWS-VPC-Architecture"
-               target="_blank">View on GitHub</a>
+    <section id="contact" class="section container">
+
+        <div class="section-heading reveal">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>Let's <span class="gradient-text">Connect</span></h2>
+            <p>Have an opportunity or want to connect? Feel free to reach out.</p>
         </div>
 
-        <div class="project-card">
-            <h3>Java Application Deployment Using Jenkins & Docker</h3>
-            <p>
-                Worked on deploying a Java web application using
-                Jenkins CI/CD, Maven, GitHub, Docker and AWS EC2.
-            </p>
+        <div class="contact-card reveal">
+
             <a href="https://github.com/sandeep3474"
-               target="_blank">View GitHub Profile</a>
+               target="_blank" rel="noopener noreferrer">
+                <span>⌘</span>
+                GitHub
+                <b>↗</b>
+            </a>
+
+            <a href="https://www.linkedin.com/"
+               target="_blank" rel="noopener noreferrer">
+                <span>in</span>
+                LinkedIn
+                <b>↗</b>
+            </a>
+
+            <a href="mailto:YOUR_EMAIL@example.com">
+                <span>✉</span>
+                Email
+                <b>↗</b>
+            </a>
+
         </div>
+
     </section>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Interested in Cloud and DevOps opportunities.</p>
 
-        <p>
-            GitHub:
-            <a href="https://github.com/sandeep3474" target="_blank">
-                My GitHub Profile
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                SANDEEP Reddy<span>.DEV</span>
             </a>
-        </p>
 
-        <p>
-            LinkedIn:
-            <a href="https://www.linkedin.com/" target="_blank">
-                Connect with me
-            </a>
-        </p>
-    </section>
+            <p>Designed & Built with passion.</p>
 
-    <footer>
-        <p>© 2026 Sandeep | Cloud & DevOps Portfolio</p>
+            <p>© 2026 Sandeep Reddy. All rights reserved.</p>
+
+        </div>
+
     </footer>
 
 </body>
